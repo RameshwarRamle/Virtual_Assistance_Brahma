@@ -1,0 +1,16 @@
+<div class="row mt-5">
+    <div class="col-md-4 mb-3" *ngFor="let post of postarr">
+        <div class="card">
+            <div class="card-header">
+                <h1>{{post.title}}</h1>
+            </div>
+            <div class="card-body">
+                <p>{{post.body}}</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <button mat-raised-button color="primary">Edit</button>
+                <button mat-raised-button color="warn">Remove</button>
+            </div>
+        </div>
+    </div>
+</div>

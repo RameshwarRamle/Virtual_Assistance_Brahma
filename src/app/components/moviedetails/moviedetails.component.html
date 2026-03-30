@@ -1,0 +1,21 @@
+<div class="movie-card">
+
+    <div class="poster-box">
+        <img *ngIf="singlemovie" [src]="singlemovie.poster_path" alt="movie">
+
+        <div class="overlay">
+            <p>{{singlemovie.overview}}</p>
+
+            <div class="btns">
+                <button mat-raised-button color="primary">Edit</button>
+                <button mat-raised-button color="warn">Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="info">
+        <h2>{{singlemovie.title}}</h2>
+        <span class="rating">⭐ {{singlemovie.vote_average}}</span>
+    </div>
+
+</div>
